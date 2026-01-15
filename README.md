@@ -18,16 +18,23 @@ The goal is to provide a **reference framework** for anyone interested in:
 ## Project Structure
 
 ```
+.
 ├── docs
-│ ├── melsec
-│ │ └── melsec_f_programming_manual.pdf
-│ ├── melsec_fx_ladder_execution_semantics_specification_v_1.md
-│ ├── melsec_fx_ladder_reference_vm_specification_v_1.md
-│ ├── melsec_fx_simulator_behavior_gap_and_decision_log_v_1.md
-│ ├── melsec_fx_simulator_conformance_test_specification_v_1.md
-│ ├── melsec_fx_simulator_test_case_dsl_specification_v_1.md
-│ └── melsec_vm_specification_v_1.md
+│   ├── advanced
+│   │   ├── melsec_fx_vm_aot_v_1.md
+│   │   └── melsec_fx_vm_jit_v_1.md
+│   ├── melsec
+│   │   └── melsec_f_programming_manual.pdf
+│   ├── melsec_fx_ladder_execution_semantics_specification_v_1.md
+│   ├── melsec_fx_ladder_reference_vm_specification_v_1.md
+│   ├── melsec_fx_simulator_behavior_gap_and_decision_log_v_1.md
+│   ├── melsec_fx_simulator_conformance_test_specification_v_1.md
+│   ├── melsec_fx_simulator_test_case_dsl_specification_v_1.md
+│   ├── melsec_vm_specification_v_1.md
+│   └── pics
+│       └── SimulationArchitecture.jpg
 └── README.md
+
 ```
 
 ## Simulator Architecture
